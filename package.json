@@ -1,6 +1,10 @@
 {
   "name": "nextjs-typescript-tailwind",
   "version": "0.1.0",
+  "author": {
+    "name": "Mariel Catapang",
+    "url": "https://annemariel.com"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",
